@@ -29,7 +29,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Tenho 22 anos e estudo **Análise e Desenvolvimento de Sistemas na PUC Goiás**.
+Tenho 22 anos e sou formado em **Análise e Desenvolvimento de Sistemas pela PUC Goiás**.
 
 Sou apaixonado por desenvolvimento de software, automação e criação de soluções que resolvam problemas reais.
 
