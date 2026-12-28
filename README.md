@@ -29,7 +29,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Tenho 22 anos e sou formado em **Análise e Desenvolvimento de Sistemas pela PUC Goiás**.
+Sou formado em **Análise e Desenvolvimento de Sistemas pela PUC Goiás**.
 
 Sou apaixonado por desenvolvimento de software, automação e criação de soluções que resolvam problemas reais.
 
@@ -124,6 +124,14 @@ Meu objetivo é evoluir constantemente como desenvolvedor e construir aplicaçõ
     </td>
   </tr>
 </table>
+
+### JV Desktop e JV Music
+
+O JV Desktop reúne meu portfólio, currículo e projetos em uma interface interativa. O JV Music inclui biblioteca local, fila e o player incorporado do YouTube.
+
+- [Abrir JV Desktop](https://jvtopsilva090.github.io/)
+- [Conhecer JV Music](https://jvtopsilva090.github.io/jv-music.html)
+- [Código-fonte do portfólio](https://github.com/Jvtopsilva090/jvtopsilva090.github.io)
 
 <p align="center">
   <a href="https://github.com/Jvtopsilva090?tab=repositories"><img src="https://img.shields.io/badge/Ver_todos_os_repositórios-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Ver todos os repositórios" /></a>
